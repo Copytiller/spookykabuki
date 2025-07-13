@@ -1,0 +1,13 @@
+Go to: https://discord.com/developers/applications/
+Create an application.
+Grab a 'Discord Provided Link' from the 'Installation' tab from the left hand side.
+Go to the OAuth2 Tab from the left hand side list.
+Use that link as the URI. The only scope to check is 'bot'.
+
+In the code:
+Fill in the variables for the discord server's voice and text channel variables, as well as the token variable.
+Install FFMPEG and assign an appropriate audio file into the folder with the .py file.
+
+That's it!
+
+(In case the module has been updated since this bot was made, here is the documentation: https://discordpy.readthedocs.io/en/stable/)
