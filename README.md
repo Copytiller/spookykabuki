@@ -14,5 +14,3 @@ A rudimentary Discord bot built with discord.py that can join a voice channel, p
 5. Put an audio file named `alert.mp4` in the same folder
 6. Run `python DiscordBot.py`
 
-> [!IMPORTANT]
-> Never commit your real bot token.
